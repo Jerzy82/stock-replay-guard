@@ -1,0 +1,26 @@
+{
+  "rebuildIdentical": true,
+  "sha256": "17edc38faaea7a842312a8039f22170d625d84d0f1f64db45d45e581d5211a0a",
+  "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+  "queries": [
+    {
+      "label": "identity",
+      "receiptId": "qr_abd003cd6e7d4f83954c795d",
+      "integrity": "record-and-replay",
+      "bundleSha256": "sha256-80524a70c7e755bc57b3e9cf058e66b131a4889fe44918a4548bee7246c166d0"
+    },
+    {
+      "label": "sequence",
+      "receiptId": "qr_2a96ea9d1c7649c38d2b7dce",
+      "integrity": "record-and-replay",
+      "bundleSha256": "sha256-be220a993a42feaadd6bc00bbbf47841e66a57628594a83129ab320dee0ec065"
+    },
+    {
+      "label": "conservation",
+      "receiptId": "qr_8183bc79dfe849a6b157e08f",
+      "integrity": "record-and-replay",
+      "bundleSha256": "sha256-b8593faccfa9c53515c24cb0a34085d88e49848a2f817ef31aeed1739c622a2e"
+    }
+  ],
+  "tamperRejected": true
+}

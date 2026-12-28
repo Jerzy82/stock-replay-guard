@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-184bda55894bfe5f49574b05626050cc78b922f83b584326168a7f32cd7e8fc9",
+      "kind": "chunk",
+      "excerpt": "source: skills/stockconservation/SKILL.md\nlocator: lines 1-5\n\n---\nname: stockconservation\ndescription: Check integer stock conservation at every causal step and suppress unsafe conclusions.\n---",
+      "start": 0,
+      "end": 193,
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-10ab75d1d50a22bba0487d19d933dc51400ac67dc7ea6ee9b8e33be2d767b342",
+      "resultRoot": "sha256-3049c30ae9db84e877923665214ad1111df2e0aacca0d677d73408bcc248ff12",
+      "receiptId": "qr_8183bc79dfe849a6b157e08f",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-cb5350e386d6a22b46160a0925342119602ee59ee96b973f2c0948637d9aabba",
+      "kind": "chunk",
+      "excerpt": "source: skills/stockconservation/SKILL.md\nlocator: lines 6-17\n\n# stockconservation\n\nWith a nonnegative opening quantity, add positive integer RECEIPT quantities\nand subtract positive integer SHIP quantities. Check each causal prefix,\nincluding the opening quantity. A later receipt cannot repair a negative\nearlier prefix. Stop with the first offending sequence. Only give a closing\nquantity when duplicate identity, sequence completeness and prefix checks\nall pass. Otherwise return an explicit abstention and reason. This model\ndoes not cover reservations, returns, lot control or real warehouse decisions.\nA Knolo receipt proves retrieval of a pinned rule, not that a calculation\nfollowed it; deterministic replay and tests independently check that calculation.",
+      "start": 0,
+      "end": 764,
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-10ab75d1d50a22bba0487d19d933dc51400ac67dc7ea6ee9b8e33be2d767b342",
+      "resultRoot": "sha256-3049c30ae9db84e877923665214ad1111df2e0aacca0d677d73408bcc248ff12",
+      "receiptId": "qr_8183bc79dfe849a6b157e08f",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_8183bc79dfe849a6b157e08f",
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-10ab75d1d50a22bba0487d19d933dc51400ac67dc7ea6ee9b8e33be2d767b342",
+      "resultRoot": "sha256-3049c30ae9db84e877923665214ad1111df2e0aacca0d677d73408bcc248ff12",
+      "match": "all"
+    }
+  ]
+}

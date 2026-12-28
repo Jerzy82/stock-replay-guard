@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-b553fb98b538525ba382222431041f3291c3d751cc2442ccb791ee3e9c29a27a",
+      "kind": "chunk",
+      "excerpt": "source: skills/stockduplicate/SKILL.md\nlocator: lines 1-5\n\n---\nname: stockduplicate\ndescription: Replay immutable warehouse event identifiers and reject inconsistent repeat payloads.\n---",
+      "start": 0,
+      "end": 186,
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-0918dbc926fab43c88e5e48cfe1c7ca54273b5fe28f006cf91107a99e9bed2ff",
+      "resultRoot": "sha256-cd070c60f577d39c91235d152e59fcbcccd6e1ad2bec8bfa4673ed8d0c0ff3bb",
+      "receiptId": "qr_abd003cd6e7d4f83954c795d",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-c08eb02d766605bc0a8aabfe49f0c1c73f1a820fd63fb80992b5886f05bd3a92",
+      "kind": "chunk",
+      "excerpt": "source: skills/stockduplicate/SKILL.md\nlocator: lines 6-15\n\n# stockduplicate\n\nFor a single fictional stock ledger, an event ID is an immutable identity.\nCollapse repeat IDs only when the normalized business tuple (sequence, operation,\nquantity) agrees exactly. Arrival position is not part of the business tuple.\nNever count a repeated event twice. If an ID has conflicting payloads, abstain\nfrom the whole aggregate instead of guessing which version is correct. Report\nthe conflicting ID and require reconciliation. These are rules of this demo,\nnot claims about a particular warehouse product.",
+      "start": 0,
+      "end": 595,
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-0918dbc926fab43c88e5e48cfe1c7ca54273b5fe28f006cf91107a99e9bed2ff",
+      "resultRoot": "sha256-cd070c60f577d39c91235d152e59fcbcccd6e1ad2bec8bfa4673ed8d0c0ff3bb",
+      "receiptId": "qr_abd003cd6e7d4f83954c795d",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_abd003cd6e7d4f83954c795d",
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-0918dbc926fab43c88e5e48cfe1c7ca54273b5fe28f006cf91107a99e9bed2ff",
+      "resultRoot": "sha256-cd070c60f577d39c91235d152e59fcbcccd6e1ad2bec8bfa4673ed8d0c0ff3bb",
+      "match": "all"
+    }
+  ]
+}

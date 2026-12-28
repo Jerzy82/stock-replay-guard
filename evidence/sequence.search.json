@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-1a99d00ad9b2ec57b623bfc6a3e1a057ebf91e0d592e6272c2945616d01aee77",
+      "kind": "chunk",
+      "excerpt": "source: skills/stocksequence/SKILL.md\nlocator: lines 6-16\n\n# stocksequence\n\nA synthetic ledger has a declared inclusive sequence watermark, issued by the\nsource independently of message arrival. After exact replay collapse, require\nexactly one distinct event for each sequence number from one to the watermark.\nArrival order may be arbitrary. Missing sequence numbers mean the aggregate\nis incomplete; different IDs at the same sequence mean it is ambiguous.\nAn event beyond the declared watermark is not part of this snapshot; this demo\nrejects it rather than silently combining snapshots. Replay accepted events in\nascending sequence, not ingestion order.",
+      "start": 0,
+      "end": 657,
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-73a4b80c85367889b258c2629197841621b2ee28118b0065a0e7917df764eeee",
+      "resultRoot": "sha256-c4e631e68cc5d6c465ea05c822951594871ec473c859d2f4d3685151ae71ba8f",
+      "receiptId": "qr_2a96ea9d1c7649c38d2b7dce",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-bce6ce1eec99b955cf02b62cce9a2113e312240f320398bdd8445b30e93227b3",
+      "kind": "chunk",
+      "excerpt": "source: skills/stocksequence/SKILL.md\nlocator: lines 1-5\n\n---\nname: stocksequence\ndescription: Reassemble a causal stock event sequence and identify missing or competing versions.\n---",
+      "start": 0,
+      "end": 183,
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-73a4b80c85367889b258c2629197841621b2ee28118b0065a0e7917df764eeee",
+      "resultRoot": "sha256-c4e631e68cc5d6c465ea05c822951594871ec473c859d2f4d3685151ae71ba8f",
+      "receiptId": "qr_2a96ea9d1c7649c38d2b7dce",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_2a96ea9d1c7649c38d2b7dce",
+      "stateRoot": "sha256-cb7bf8ca251e299999cdae519ca575928c9141bbd1d1b68d55a19c614ed52b54",
+      "planRoot": "sha256-73a4b80c85367889b258c2629197841621b2ee28118b0065a0e7917df764eeee",
+      "resultRoot": "sha256-c4e631e68cc5d6c465ea05c822951594871ec473c859d2f4d3685151ae71ba8f",
+      "match": "all"
+    }
+  ]
+}
